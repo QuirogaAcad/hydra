@@ -13,6 +13,8 @@
 
 ![Hydra Launcher Home Page](docs/screenshot.png)
 
+**English** · [Español](README.es.md)
+
 </div>
 
 ## Download
